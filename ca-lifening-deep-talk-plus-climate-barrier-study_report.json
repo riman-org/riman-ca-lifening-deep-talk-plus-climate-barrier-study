@@ -862,5 +862,9 @@
       ],
       "conclusion": "Cette étude confirme que LIFENING Deep Talk Plus détient un potentiel significatif sur le marché canadien, porté par une confiance robuste dans sa formulation brevetée d'Oxyde de Zinc et des notes favorables de texture dans des conditions humides. Cependant, le NPS négatif et la faible satisfaction concernant le contrôle de brillance indiquent des lacunes critiques dans l'expérience consommateur et le plaidoyer de marque. Le succès repose sur l'atténuation du scepticisme des ingrédients grâce à une éducation transparente alignée sur Santé Canada et l'optimisation des performances de la formule dans des scénarios à haute humidité. En tirant parti de l'engagement élevé des professionnels B2B et des démographies aisées, RIMAN peut transformer la satisfaction passive en loyauté active, établissant Deep Talk Plus comme une solution de barrière adaptative climatique de premier plan."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
