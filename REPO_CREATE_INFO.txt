@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-ca-lifening-deep-talk-plus-climate-barrier-study
+Description (345/350 chars): RIMAN Skincare & LIFENING Deep Talk Plus (Canada) — Clinical & Microclimate Evaluation of LIFENING Deep Talk Plus in the Canadian Market. 6-language research paper (PDF/LaTeX), n=200 quantitative dataset (Mean 3.49/5.0) & descending INCI analysis: https://www.riman.win/www/en/reports/detail/ca-lifening-deep-talk-plus-climate-barrier-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/ca-lifening-deep-talk-plus-climate-barrier-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-ca-lifening-deep-talk-plus-climate-barrier-study
+GitHub Pages URL: https://riman-org.github.io/riman-ca-lifening-deep-talk-plus-climate-barrier-study/
